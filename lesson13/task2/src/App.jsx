@@ -7,9 +7,9 @@ const App = () => {
   return (
     <div className="page">
       <BrowserRouter>
-       <ul class="navigation">
-        <li class="navigation__item"><Link to='/' >Home</Link></li>
-        <li class="navigation__item"><Link to='/products'>Products</Link></li>
+       <ul className="navigation">
+        <li className="navigation__item"><Link to='/' >Home</Link></li>
+        <li className="navigation__item"><Link to='/products'>Products</Link></li>
        </ul>
        <Route path='/' exact><Home /></Route>
        <Route path='/products' component={Products} />

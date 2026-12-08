@@ -1,9 +1,8 @@
 import React from 'react';
 
-const Product = () => {
-    const { productId } = useParams();
+const Product = ({match}) => {
     return (
-        <div className="product">{productId}</div>
+        <div className="product">{match.params.productId}</div>
     )
 }
 export default Product;
