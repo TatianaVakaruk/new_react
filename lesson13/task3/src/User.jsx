@@ -4,7 +4,7 @@ class User extends Component {
   state = {
     userName: this.props.match.params.userId,
     location: '',
-    url: '',
+    avatarUrl: '',
   }
   componentDidMount(){
     this.fetchUserData();
@@ -21,7 +21,7 @@ class User extends Component {
         this.setState({
           userName: data.name || this.props.match.params.userId,
           location: data.location || '',
-          url: data.avatar_url || '',
+          avatarUrl: data.avatar_url || '',
         });
       });
   }
@@ -31,7 +31,7 @@ class User extends Component {
     <div className="user">
       <img
         alt="User Avatar"
-        src={this.state.url}
+        src={this.state.avatarUrl}
         className="user__avatar"
       />
       <div className="user__info">
